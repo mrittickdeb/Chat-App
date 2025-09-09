@@ -50,16 +50,16 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyCqG5nmkXM4zz3RKWn4dkXs8_V6CJgYzMw',
-    appId: '1:357024690768:android:7ef19c5c5789d5d3dd9755',
+    apiKey: 'API_KEY',
+    appId: 'API_ID',
     messagingSenderId: '357024690768',
     projectId: 'chat-app-415e1',
     storageBucket: 'chat-app-415e1.firebasestorage.app',
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyB7YlZVAVigNkANauuwQiWYkMQYiOmsgwI',
-    appId: '1:357024690768:ios:11297c25a0c0a684dd9755',
+    apiKey: 'API_KEY',
+    appId: 'API_ID',
     messagingSenderId: '357024690768',
     projectId: 'chat-app-415e1',
     storageBucket: 'chat-app-415e1.firebasestorage.app',
